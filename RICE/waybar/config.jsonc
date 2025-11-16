@@ -1,0 +1,74 @@
+{
+    "layer": "top", 
+    "position": "top", 
+    "height": 42, 
+    "spacing": 10,
+
+
+    "modules-left": [
+        "temperature#cpu",
+        "temperature#gpu",
+        "memory",
+        "network",
+        "hyprland/language",
+        "clock"   
+    ],
+
+    "modules-right": [    
+        "hyprland/workspaces"
+    ],
+
+
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "format-icons": {
+        "active": "●",
+        "default": "○" 
+    },
+        "persistent-workspaces": {
+        "*": 7
+        }
+    },
+
+    "clock": {
+        "format": " {:%H:%M} ", 
+        "tooltip": false,
+        "on-click": "./galendae/galendae -c ~/galendae/config/dark.conf" 
+    },
+
+    "temperature#cpu": {
+        "hwmon-path-abs": "/sys/devices/pci0000:00/0000:00:18.3/hwmon",
+        "input-filename": "temp1_input",
+        "format": "  CPU {temperatureC} °C ",
+        "interval": 1,
+        "tooltip": false
+    },
+
+    "temperature#gpu": {
+        "thermal-zone": 2,
+        "hwmon-path": ["/sys/class/hwmon/hwmon2/temp1_input", "/sys/class/thermal/thermal_zone0/temp"],
+        "format": "󰢮  GPU {temperatureC} °C ",
+        "return-type": "",
+        "interval": 1,
+        "tooltip": false
+    },
+
+    "memory": {
+        "format": "󰒋  RAM {used} GiB ",
+        "interval": 1,
+        "tooltip": false
+    },
+
+    "network": {
+        "format-wifi": "  ({signalStrength}%) ",
+        "format-ethernet": "󰡁 Ethernet ",
+        "format-disconnected": "󱞐 ",
+        "tooltip": false
+    },
+
+    "hyprland/language": {
+        "format": "  {}",
+        "format-en": "EN",
+        "format-ru": "RU"
+    }
+}

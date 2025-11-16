@@ -1,0 +1,108 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "auto",
+    "source": "~/.config/fastfetch/s.png",
+    "padding": {
+    "left": 2,
+    "top": 1
+    },
+    "width": 45
+  },
+  
+  "modules": [
+    "break",
+  {
+    "type": "custom",
+    "format": "\u001b[31m♡\u001b[37m-\u001b[33;48;1m♡\u001b[37m-\u001b[33m♡\u001b[37m-\u001b[32m♡\u001b[37m-\u001b[34m♡\u001b[37m-\u001b[35m♡"
+  },
+	{
+    "type": "custom",
+    "format": "   \u001b[33;1mSENKO"
+  },
+	{
+    "type": "custom",
+    "format": "\u001b[31m♡\u001b[37m-\u001b[33;48;1m♡\u001b[37m-\u001b[33m♡\u001b[37m-\u001b[32m♡\u001b[37m-\u001b[34m♡\u001b[37m-\u001b[35m♡"
+  },
+  {
+    "type": "custom",
+    "format": "\u001b[37;1m┌─────────────────SYSTEM─────────────────┐"
+  },
+  {
+    "type":"kernel",
+    "key": "  Kernel",
+    "keyColor": "white"
+  },
+  {
+    "type": "os",
+    "key": "  Distribution",
+    "keyColor": "white"
+  },
+  {
+    "type": "terminal",
+    "key": "  Terminal",
+    "keyColor": "white"
+  },
+  {
+    "type": "custom",
+    "format": "\u001b[37;1m└─────────────────SYSTEM─────────────────┘"
+  },
+
+	"break",
+  {
+    "type": "custom",   
+    "format": "\u001b[34;1m┌───────────────COMPONENTS───────────────┐"
+  },
+  {
+    "type": "cpu",
+    "key": "  CPU",
+    "keyColor": "blue",
+	  "format": "\u001b[34;1m{name}"
+  },
+  {
+    "type": "gpu",
+    "key": "󰢮  GPU",
+    "keyColor": "blue",
+	  "format": "\u001b[34;1m{name}"
+  },
+  {
+    "type": "memory",
+    "key": "󰒋  RAM",
+    "format": "\u001b[34;1m{1} / {2}",
+    "keyColor": "blue"
+  },
+  {
+    "type": "custom",
+    "format": "\u001b[34;1m└───────────────COMPONENTS───────────────┘"
+  },
+
+  "break",
+  {
+    "type": "custom",
+    "format": "\u001b[31;1m┌──────────────────Data──────────────────┐"
+  },
+  {
+    "type": "physicaldisk",
+    "key": "  SSD M.2",
+    "format": "\u001b[31;1m{1} {2}",
+    "keyColor": "red"
+  },
+  {  
+    "type": "swap",
+    "key": "  Swap",
+    "format": "\u001b[31;1m{1} / {2}",
+    "keyColor": "red"
+  },
+  {
+    "type": "packages",
+    "key": "  Packages",
+    "format": "\u001b[31;1m{1} (pacman)",
+    "keyColor": "red"
+  },
+  {
+    "type": "custom",
+    "format": "\u001b[31;1m└──────────────────Data──────────────────┘"
+  },
+  "break"
+  ]
+}

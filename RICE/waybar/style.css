@@ -1,0 +1,98 @@
+* {
+    font-family: "JetBrainsMono Nerd";
+    font-size: 20px;
+    transition: background-color .2s ease-out;    
+}
+
+window#waybar {
+    background: transparent;
+}
+
+.modules-left,
+.modules-right {
+    margin-top: 6px;
+}
+
+.modules-left {
+    background: rgba(20, 20, 25, 0.85);
+    padding-left: 15px;
+    padding-right: 7px;
+    border-radius: 15px;
+    margin-left: 20px;
+    border: 2px solid rgba(255, 64, 255, 0.4);
+    box-shadow: 0 0 10px rgba(255, 64, 255, 0.2);
+}
+
+.modules-right {
+    background: rgba(20, 20, 25, 0.85);
+    padding-left: 5px;
+    padding-right: 5px;
+    border-radius: 15px;
+    margin-right: 15px;
+    border: 2px solid rgba(255, 64, 255, 0.4);
+    box-shadow: 0 0 10px rgba(255, 64, 255, 0.2);
+}
+
+#cpu,
+#temperature.cpu,
+#temperature.gpu,
+#memory,
+#network,
+#language {
+    font-family: "Chakra Petch";
+    font-weight: 700;
+    font-size: 17px;
+}
+
+#workspaces button{
+    color: #ffffff;
+    background: transparent;
+    border: none;
+}
+
+#workspaces button.active {
+    color: #ff40ff;
+    text-shadow: 0 0 8px rgba(255, 64, 255, 0.8);
+}
+
+#workspaces button:hover {
+    color: rgba(255, 64, 255, 0.7);
+    border: none;
+    box-shadow: none;
+}
+
+#clock {
+    font-family: "Chakra Petch";
+    font-weight: 900;
+    font-size: 19;
+    color: #ffd700;
+    text-shadow: 0 0 5px rgba(255, 215, 0, 0.5);
+}
+
+
+
+
+#temperature.cpu {
+    color: #ff40ff;
+    text-shadow: 0 0 5px rgba(255, 64, 255, 0.5);
+}
+
+#temperature.gpu {
+    color: #00ffff;
+    text-shadow: 0 0 5px rgba(0, 255, 255, 0.5);
+}
+
+#memory {
+    color: #ffffff;
+    text-shadow: 0 0 3px rgba(255, 255, 255, 0.3);
+}
+
+#network {
+    color: #00ff00;
+    text-shadow: 0 0 5px rgba(0, 255, 0, 0.5);
+}
+
+#language {
+    color: #ff80ff;
+    text-shadow: 0 0 3px rgba(255, 128, 255, 0.5);
+}
